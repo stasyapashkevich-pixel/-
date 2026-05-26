@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Мам, я расту | Кризисы возраста 3 и 7 лет | Детская психология</title>
+    <meta name="description" content="Профессиональный разбор кризисов трёх и семи лет: симптомы, причины, рекомендации для родителей и педагогов.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f5f2ef;
+            color: #2c2b28;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            letter-spacing: -0.01em;
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: #2c3e2f;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: #2c3e2f;
+            border-left: 4px solid #8ba888;
+            padding-left: 20px;
+            margin-top: 2rem;
+        }
+
+        h3 {
+            font-size: 1.4rem;
+            margin: 1.5rem 0 0.75rem 0;
+            color: #3a5a3e;
+        }
+
+        h4 {
+            font-size: 1.1rem;
+            margin: 1rem 0 0.5rem 0;
+            color: #5a7a5e;
+            font-weight: 600;
+        }
+
+        .subhead {
+            font-size: 1.1rem;
+            color: #6a6a6a;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #e0dcd8;
+            padding-bottom: 1rem;
+        }
+
+        /* Logo Styles */
+        .site-logo-img {
+            display: inline-block;
+            max-width: 200px;
+            margin-bottom: 1.5rem;
+        }
+        .site-logo-img img {
+            width: 100%;
+            height: auto;
+            border-radius: 0;
+        }
+
+        /* Navigation Tabs */
+        .nav-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.3rem;
+            margin: 2rem 0 1.5rem;
+            background: #ffffff;
+            padding: 0.6rem 1rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+            position: sticky;
+            top: 10px;
+            z-index: 100;
+            border: 1px solid #e8e4e0;
+        }
+        .tab-btn {
+            background: transparent;
+            border: none;
+            padding: 0.6rem 1.2rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: 'Inter', sans-serif;
+            color: #5a5a5a;
+        }
+        .tab-btn.active {
+            background: #2c3e2f;
+            color: white;
+        }
+        .tab-btn:hover:not(.active) {
+            background: #e8e4e0;
+        }
+        .page {
+            display: none;
+            animation: fadeIn 0.3s ease;
+        }
+        .page.active-page {
+            display: block;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(8px);}
+            to { opacity: 1; transform: translateY(0);}
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 2rem 0 1.5rem 0;
+            background: #ffffff;
+            border-bottom: 1px solid #e8e4e0;
+            margin-bottom: 2rem;
+        }
+        .hero-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 2rem;
+        }
+        .hero-text { flex: 1.2; }
+        .hero-badge {
+            background: #e8f0e6;
+            display: inline-block;
+            padding: 0.25rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #2c3e2f;
+            margin-bottom: 1rem;
+            letter-spacing: 0.5px;
+        }
+        .hero-stats {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+            flex-wrap: wrap;
+        }
+        .stat {
+            background: #f8f6f4;
+            padding: 0.4rem 1rem;
+            border-radius: 6px;
+            font-weight: 500;
+            font-size: 0.85rem;
+            color: #3a5a3e;
+        }
+        .stat span {
+            font-weight: 700;
+            color: #2c3e2f;
+        }
+        .hero-img svg { max-width: 240px; width: 100%; height: auto; opacity: 0.7; }
+
+        /* Cards */
+        .crisis-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        .crisis-card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+            border: 1px solid #e8e4e0;
+            transition: all 0.2s ease;
+        }
+        .crisis-card:hover { 
+            transform: translateY(-3px); 
+            box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        }
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.2rem;
+        }
+        .age-icon {
+            font-size: 1.8rem;
+            font-weight: 700;
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #e8f0e6;
+            color: #2c3e2f;
+        }
+        .symptom-list {
+            list-style: none;
+            margin: 1rem 0;
+        }
+        .symptom-list li {
+            margin-bottom: 0.5rem;
+            padding-left: 1.3rem;
+            position: relative;
+            font-size: 0.9rem;
+        }
+        .symptom-list li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #8ba888;
+            font-weight: bold;
+        }
+        .advice-box {
+            background: #f8f6f4;
+            border-radius: 12px;
+            padding: 1rem;
+            margin-top: 1rem;
+            border-left: 3px solid #8ba888;
+        }
+        .quote {
+            font-style: italic;
+            border-left: 3px solid #8ba888;
+            padding: 1rem 1.5rem;
+            background: #f8f6f4;
+            border-radius: 12px;
+            margin: 2rem 0;
+            font-size: 0.95rem;
+            color: #4a4a4a;
+        }
+        .comparison {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            border: 1px solid #e8e4e0;
+        }
+        .comp-row {
+            display: flex;
+            flex-wrap: wrap;
+            border-bottom: 1px solid #e8e4e0;
+            padding: 0.8rem 0;
+        }
+        .comp-title { width: 170px; font-weight: 600; color: #2c3e2f; }
+        .comp-desc { flex: 1; color: #5a5a5a; }
+        .tip-section {
+            background: #f8f6f4;
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        /* Изображения */
+        .images-section {
+            margin: 2rem 0 1.5rem;
+        }
+        .image-block {
+            text-align: center;
+            margin-bottom: 2rem;
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 1.2rem;
+            border: 1px solid #e8e4e0;
+        }
+        .image-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: #2c3e2f;
+            margin-bottom: 0.8rem;
+            font-weight: 600;
+        }
+        .image-block img {
+            max-width: 80%;
+            border-radius: 12px;
+            border: 1px solid #e8e4e0;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+        .image-block img:hover {
+            opacity: 0.9;
+        }
+        .image-caption {
+            margin-top: 0.5rem;
+            color: #8a8a8a;
+            font-size: 0.8rem;
+        }
+
+        /* Презентации, реферат */
+        .presentation-block {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            border: 1px solid #e8e4e0;
+            transition: all 0.2s;
+        }
+        .presentation-block:hover {
+            box-shadow: 0 4px 16px rgba(0,0,0,0.04);
+        }
+        .big-emoji {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            opacity: 0.7;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            color: #2c3e2f;
+            margin-bottom: 0.5rem;
+        }
+        .section-subtitle {
+            color: #7a7a7a;
+            margin-bottom: 1.5rem;
+            font-size: 0.9rem;
+        }
+        .presentation-link {
+            display: inline-block;
+            background: #2c3e2f;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: all 0.2s;
+            margin: 0.3rem;
+        }
+        .presentation-link:hover {
+            background: #3a5a3e;
+        }
+        
+        /* Маленькие изображения на странице презентации */
+        .presentation-small-image {
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+        .presentation-small-image iframe {
+            width: 100%;
+            max-width: 350px;
+            height: 200px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        /* Дополнительное маленькое изображение под второй кнопкой */
+        .presentation-extra-image {
+            margin-top: 1rem;
+            text-align: center;
+        }
+        .presentation-extra-image iframe {
+            width: 100%;
+            max-width: 350px;
+            height: 200px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        /* Маленькое изображение на странице реферата */
+        .essay-image-container {
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+        .essay-small-iframe {
+            width: 100%;
+            max-width: 400px;
+            height: 300px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        
+        /* Обычное изображение на странице ментальной карты (большое) */
+        .mindmap-image-container {
+            margin-top: 1.5rem;
+            text-align: center;
+        }
+        .mindmap-iframe {
+            width: 100%;
+            height: 600px;
+            border: none;
+            border-radius: 12px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+        }
+        
+        .img-caption {
+            margin-top: 0.8rem;
+            color: #8a8a8a;
+            font-size: 0.8rem;
+        }
+
+        /* Паспорт */
+        .profile-card {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 1.5rem;
+            border: 1px solid #e8e4e0;
+        }
+        .profile-field {
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+            padding: 0.7rem 0;
+            border-bottom: 1px solid #e8e4e0;
+        }
+        .profile-field:last-child {
+            border-bottom: none;
+        }
+        .profile-label {
+            width: 100px;
+            font-weight: 600;
+            color: #2c3e2f;
+            font-size: 0.85rem;
+        }
+        .profile-value {
+            flex: 1;
+            color: #5a5a5a;
+            font-size: 0.9rem;
+        }
+        .about-text, .site-text {
+            background: #f8f6f4;
+            padding: 0.6rem 0.8rem;
+            border-radius: 8px;
+            margin-top: 0.3rem;
+            font-size: 0.85rem;
+        }
+        .emoji-deco {
+            font-size: 1rem;
+            margin-right: 0.3rem;
+        }
+
+        /* Литература */
+        .literature-block, .book-section {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 1.2rem;
+            margin-bottom: 1.2rem;
+            border: 1px solid #e8e4e0;
+        }
+        .book-title {
+            font-weight: 600;
+            font-size: 1rem;
+            color: #2c3e2f;
+            margin-bottom: 0.4rem;
+        }
+        .guide-table {
+            background: #f8f6f4;
+            border-radius: 12px;
+            padding: 1rem;
+            margin: 1rem 0;
+            overflow-x: auto;
+        }
+        .guide-table table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.85rem;
+        }
+        .guide-table th, .guide-table td {
+            padding: 0.6rem;
+            text-align: left;
+            border-bottom: 1px solid #e0dcd8;
+        }
+        .warning-note {
+            background: #f8f6f4;
+            border-radius: 12px;
+            padding: 1rem;
+            text-align: center;
+            color: #5a5a5a;
+            font-size: 0.85rem;
+        }
+
+        /* Словарь */
+        .dictionary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+        .dict-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 1rem;
+            border: 1px solid #e8e4e0;
+            transition: all 0.2s;
+        }
+        .dict-card:hover {
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+        .dict-term {
+            font-weight: 600;
+            font-size: 1rem;
+            color: #2c3e2f;
+            margin-bottom: 0.3rem;
+            padding-left: 10px;
+            border-left: 3px solid #8ba888;
+        }
+        .dict-desc {
+            color: #6a6a6a;
+            font-size: 0.85rem;
+            line-height: 1.4;
+        }
+        .dict-section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: #2c3e2f;
+            margin: 1.5rem 0 1rem 0;
+        }
+
+        /* Iframe контейнеры */
+        .game-container, .worksheet-container {
+            background: #ffffff;
+            border-radius: 16px;
+            padding: 1rem;
+            margin: 1.5rem 0;
+            border: 1px solid #e8e4e0;
+        }
+        .game-iframe, .worksheet-iframe {
+            width: 100%;
+            height: 550px;
+            border: none;
+            border-radius: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem 0;
+            border-top: 1px solid #e8e4e0;
+            margin-top: 2.5rem;
+            color: #8a8a8a;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 750px) {
+            h1 { font-size: 2rem; }
+            h2 { font-size: 1.5rem; }
+            .nav-tabs { border-radius: 10px; padding: 0.5rem; }
+            .tab-btn { padding: 0.4rem 0.8rem; font-size: 0.7rem; }
+            .comp-title { width: 100%; margin-bottom: 0.3rem; }
+            .presentation-link { font-size: 0.8rem; padding: 0.5rem 1rem; }
+            .profile-label { width: 100%; margin-bottom: 0.3rem; }
+            .profile-field { flex-direction: column; }
+            .image-block img { max-width: 100%; }
+            .game-iframe, .worksheet-iframe { height: 400px; }
+            .presentation-small-image iframe { max-width: 280px; height: 160px; }
+            .presentation-extra-image iframe { max-width: 280px; height: 160px; }
+            .essay-small-iframe { max-width: 100%; height: 250px; }
+            .mindmap-iframe { height: 350px; }
+            .dictionary-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="hero">
+    <div class="container hero-content">
+        <div class="hero-text">
+            <div class="site-logo-img">
+                <img src="https://i.ibb.co/MDRkdDLx/logo.png" alt="Мам, я расту">
+            </div>
+            <div class="hero-badge">ПРОФЕССИОНАЛЬНЫЙ РАЗБОР</div>
+            <h1>Мам, я расту</h1>
+            <p class="subhead">Детальный анализ возрастных кризисов: психологические механизмы, симптомы и практические рекомендации для родителей и педагогов.</p>
+            <div class="hero-stats">
+                <div class="stat"><span>87%</span> родителей отмечают изменения в 3 года</div>
+                <div class="stat"><span>94%</span> детей проходят кризис 7 лет</div>
+            </div>
+        </div>
+        <div class="hero-img">
+            <svg viewBox="0 0 200 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M80 100 L90 80 L110 75 L130 80 L140 100 L135 120 L85 120 L80 100Z" fill="#D4C5B0" stroke="#8BA888" stroke-width="1.5"/>
+                <circle cx="95" cy="92" r="3" fill="#4A5A3E"/>
+                <circle cx="115" cy="92" r="3" fill="#4A5A3E"/>
+                <path d="M100 102 Q105 107 110 102" stroke="#8BA888" stroke-width="1.5" fill="none"/>
+                <rect x="88" y="122" width="34" height="8" rx="4" fill="#B8A88A"/>
+                <path d="M65 70 L55 72 L58 62 L52 58 L60 57 L64 50 L68 57 L76 55 L72 62 L76 70 L66 69Z" fill="#D4C5B0"/>
+                <path d="M135 70 L145 72 L142 62 L148 58 L140 57 L136 50 L132 57 L124 55 L128 62 L124 70 L134 69Z" fill="#D4C5B0"/>
+            </svg>
+        </div>
+    </div>
+</div>
+
+<div class="container">
+    <div class="nav-tabs">
+        <button class="tab-btn active" data-page="main">Главная</button>
+        <button class="tab-btn" data-page="passport">Паспорт сайта</button>
+        <button class="tab-btn" data-page="presentation">Презентация</button>
+        <button class="tab-btn" data-page="essay">Реферат</button>
+        <button class="tab-btn" data-page="mindmap">Ментальная карта</button>
+        <button class="tab-btn" data-page="literature">Литература</button>
+        <button class="tab-btn" data-page="dictionary">Словарь</button>
+        <button class="tab-btn" data-page="games">Игры</button>
+        <button class="tab-btn" data-page="worksheet">Учебный лист</button>
+    </div>
+
+    <!-- СТРАНИЦА 1: ГЛАВНАЯ -->
+    <div id="main-page" class="page active-page">
+        <div class="crisis-grid">
+            <div class="crisis-card">
+                <div class="card-header"><div class="age-icon">3 года</div><h3>«Я сам!»</h3></div>
+                <p><strong>Психологическая суть:</strong> отделение от родителей, формирование активного «Я», начало становления личности.</p>
+                <h4 style="margin:1rem 0 0.5rem">Симптоматика (по Л.С. Выготскому)</h4>
+                <ul class="symptom-list">
+                    <li><strong>Негативизм</strong> — сопротивление предложениям взрослых</li>
+                    <li><strong>Упрямство</strong> — настаивание на собственном решении</li>
+                    <li><strong>Строптивость</strong> — протест против привычного уклада</li>
+                    <li><strong>Своеволие</strong> — стремление к самостоятельности</li>
+                    <li><strong>Протест-бунт</strong> — постоянные конфликты с окружением</li>
+                    <li><strong>Обесценивание</strong> — отрицание старых правил и привязанностей</li>
+                    <li><strong>Деспотизм</strong> — стремление к власти над близкими</li>
+                </ul>
+                <div class="advice-box"><p><strong>📌 Рекомендация:</strong> Предоставляйте ребёнку право выбора в безопасных рамках. Сохраняйте спокойствие при эмоциональных вспышках.</p></div>
+            </div>
+            <div class="crisis-card">
+                <div class="card-header"><div class="age-icon">7 лет</div><h3>«Я — ученик»</h3></div>
+                <p><strong>Психологическая суть:</strong> утрата детской непосредственности, формирование внутренней жизни и самооценки.</p>
+                <h4 style="margin:1rem 0 0.5rem">Ключевые проявления</h4>
+                <ul class="symptom-list">
+                    <li><strong>Манерничанье</strong> — неестественное поведение, кривлянье</li>
+                    <li><strong>Потеря непосредственности</strong> — появление паузы между желанием и действием</li>
+                    <li><strong>Симптом «горькой конфеты»</strong> — внешнее спокойствие при внутреннем страдании</li>
+                    <li><strong>Рассуждательство</strong> — бесконечные споры и вопросы</li>
+                    <li><strong>Школьная тревожность</strong> — страх неудачи, оценки</li>
+                </ul>
+                <div class="advice-box"><p><strong>📌 Рекомендация:</strong> Обсуждайте эмоции, поддерживайте адаптацию к школе без излишнего давления.</p></div>
+            </div>
+        </div>
+        <div class="quote">«Кризисы — не патология, а необходимый этап развития, открывающий новые возможности для формирования личности». — Л.С. Выготский</div>
+        
+        <h2>Сравнительный анализ кризисов</h2>
+        <div class="comparison">
+            <div class="comp-row"><div class="comp-title">Ведущая потребность</div><div class="comp-desc"><strong>3 года:</strong> автономия, независимость от взрослого. <strong>7 лет:</strong> социальное признание, компетентность.</div></div>
+            <div class="comp-row"><div class="comp-title">Центральное новообразование</div><div class="comp-desc"><strong>3 года:</strong> самосознание, гордость за достижения. <strong>7 лет:</strong> произвольность поведения, внутренний план действий.</div></div>
+            <div class="comp-row"><div class="comp-title">Эмоциональные реакции</div><div class="comp-desc"><strong>3 года:</strong> аффективные вспышки, агрессия. <strong>7 лет:</strong> тревожность, скрытность, манерность.</div></div>
+            <div class="comp-row"><div class="comp-title">Родительская стратегия</div><div class="comp-desc"><strong>3 года:</strong> предоставление выбора, переключение внимания. <strong>7 лет:</strong> диалог, объяснение причин, поддержка самооценки.</div></div>
+        </div>
+
+        <h2>Практические рекомендации</h2>
+        <div class="tip-section">
+            <h3 style="margin-top:0;">Кризис 3 лет</h3>
+            <ul style="margin-bottom: 1rem;"><li>Сохраняйте эмоциональную стабильность во время истерик</li><li>Используйте игровые формы взаимодействия вместо прямых запретов</li><li>Поощряйте самостоятельность там, где это безопасно</li><li>Избегайте ситуаций, провоцирующих конфликт</li></ul>
+            <h3>Кризис 7 лет</h3>
+            <ul><li>Создавайте семейные ритуалы, дающие чувство защищённости</li><li>Обсуждайте ошибки без ярлыков и осуждения</li><li>Постепенно расширяйте зону ответственности ребёнка</li><li>Учите вербализовать эмоции через «Я-сообщения»</li></ul>
+        </div>
+
+        <div class="images-section">
+            <div class="image-block">
+                <div class="image-title">Анкета для родителей</div>
+                <img src="https://i.ibb.co/9RWCp6C/photo.jpg" alt="Анкета" onclick="window.open(this.src)">
+                <div class="image-caption">Нажмите для увеличения</div>
+            </div>
+            <div class="image-block">
+                <div class="image-title">Тест для родителей</div>
+                <img src="https://i.ibb.co/9Hgn3TGm/photo.jpg" alt="Тест" onclick="window.open(this.src)">
+                <div class="image-caption">Нажмите для увеличения</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 2: ПАСПОРТ САЙТА -->
+    <div id="passport-page" class="page">
+        <h2>Паспорт сайта</h2>
+        <div class="profile-card" style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center;">
+            <div style="flex: 0 0 160px; text-align: center;">
+                <iframe src="https://drive.google.com/file/d/14uGCLAlEoDS591hLGwpLqkrPJOt_h6GV/preview" width="160" height="160" style="border:none; border-radius:12px;"></iframe>
+            </div>
+            <div style="flex: 1;">
+                <div class="profile-field"><div class="profile-label">ФИО</div><div class="profile-value">Пашкевич Станислава Сергеевна</div></div>
+                <div class="profile-field"><div class="profile-label">Группа</div><div class="profile-value">290225</div></div>
+                <div class="profile-field"><div class="profile-label">Факультет</div><div class="profile-value">ФДО (факультет дошкольного образования)</div></div>
+                <div class="profile-field"><div class="profile-label">О себе</div><div class="profile-value"><div class="about-text">устала от всего, потому что ты маленький котенок, а с тебя требуют как с большого 🐱</div></div></div>
+                <div class="profile-field"><div class="profile-label">Проект</div><div class="profile-value"><div class="site-text">«Кризис трёх и семи лет» — проект, созданный с душой и желанием помочь родителям.</div></div></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 3: ПРЕЗЕНТАЦИЯ (со ссылкой на iSpring) -->
+    <div id="presentation-page" class="page">
+        <div class="presentation-block">
+            <div class="big-emoji">📊</div>
+            <h3 class="section-title">Презентации</h3>
+            <div class="section-subtitle">Наглядные материалы для изучения возрастных кризисов</div>
+            <a href="https://docs.google.com/presentation/d/1btkDHa9BBPjvxl8bNB3AyCONSoRnScJ0/edit?usp=sharing" target="_blank" class="presentation-link">Основная презентация</a>
+            
+            <div class="presentation-small-image">
+                <iframe src="https://drive.google.com/file/d/1c4FJMs5ahIBxSIQxoRY0KCanODtjZ8n8/preview" title="Превью презентации"></iframe>
+                <div class="img-caption" style="margin-top: 0.5rem;">📌 Образец слайда</div>
+            </div>
+            
+            <!-- НОВАЯ ССЫЛКА НА iSPRING -->
+            <a href="https://stanislava.ispring.ru/app/preview/53ed962c-590f-11f1-943e-ca00060cdc9b" target="_blank" class="presentation-link">Интерактивная презентация</a>
+            
+            <div class="presentation-extra-image">
+                <iframe src="https://drive.google.com/file/d/1THyu2Md9jqGvOL68lb7H_ZMkQXxfEf20/preview" title="Дополнительное изображение"></iframe>
+                <div class="img-caption" style="margin-top: 0.5rem;">📌 Образец интерактива</div>
+            </div>
+            
+            <div class="img-caption">📌 Откроется в новой вкладке</div>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 4: РЕФЕРАТ -->
+    <div id="essay-page" class="page">
+        <div class="presentation-block">
+            <div class="big-emoji">📚</div>
+            <h3 class="section-title">Реферат</h3>
+            <div class="section-subtitle">Аналитический обзор кризисов 3 и 7 лет</div>
+            <a href="https://docs.google.com/document/d/1k0zfeTuOdo0mB74YVJjPoqgB7I2PaZLF/edit?usp=sharing" target="_blank" class="presentation-link">Открыть реферат</a>
+            <div class="img-caption">📌 Откроется в новой вкладке</div>
+            
+            <div class="essay-image-container">
+                <iframe class="essay-small-iframe" src="https://drive.google.com/file/d/1-ad9msfCGFJ08boo885KYH4r_9v0Ss_P/preview" title="Изображение реферата"></iframe>
+                <div class="img-caption" style="margin-top: 0.5rem;">📌 Нажмите правой кнопкой мыши на изображение, чтобы сохранить</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 5: МЕНТАЛЬНАЯ КАРТА -->
+    <div id="mindmap-page" class="page">
+        <h2>Ментальная карта</h2>
+        <div class="mindmap-image-container">
+            <iframe class="mindmap-iframe" src="https://drive.google.com/file/d/1pc47pU6kgJ-lvF3SEFqCE3cdeldTCIYu/preview" title="Ментальная карта кризисов развития"></iframe>
+            <div class="mindmap-caption">📌 Нажмите правой кнопкой мыши на изображение, чтобы сохранить или открыть в новом окне</div>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 6: ЛИТЕРАТУРА -->
+    <div id="literature-page" class="page">
+        <h2>Рекомендуемая литература</h2>
+        <div class="literature-block">
+            <p style="margin-bottom: 1rem;">Для глубокого понимания возрастных кризисов и эффективной помощи ребёнку.</p>
+        </div>
+        
+        <h3 style="font-size: 1.2rem;">Для родителей</h3>
+        <div class="book-section"><div class="book-title">Виктория Шиманская — «Детские кризисы»</div><p>Практическое руководство с конкретными фразами и алгоритмами действий для каждого кризисного периода.</p></div>
+        <div class="book-section"><div class="book-title">Людмила Петрановская — «Тайная опора: привязанность в жизни ребёнка»</div><p>Фундаментальный труд о природе детско-родительских отношений и кризисах развития.</p></div>
+        <div class="book-section"><div class="book-title">Елена Бурьевая — «Как жить с ребёнком легко. Путеводитель по детским кризисам»</div><p>Практические техники снижения родительской тревожности.</p></div>
+
+        <h3 style="font-size: 1.2rem; margin-top: 1.5rem;">Для педагогов и психологов</h3>
+        <div class="book-section"><div class="book-title">Лев Выготский — «Кризис трёх лет» и «Кризис семи лет»</div><p>Первоисточник, описывающий «семь звёзд» кризиса 3 лет и феномен потери непосредственности в 7 лет.</p></div>
+        <div class="book-section"><div class="book-title">Даниил Эльконин — «Избранные психологические труды»</div><p>Анализ связи игровой деятельности и готовности к школьному обучению.</p></div>
+        <div class="book-section"><div class="book-title">Ирина Малкина-Пых — «Возрастные кризисы детского и подросткового возраста»</div><p>Профессиональный учебник с диагностическими методиками.</p></div>
+
+        <div class="guide-table">
+            <table>
+                <thead><tr><th>Ситуация</th><th>Рекомендуемая литература</th></tr></thead>
+                <tbody>
+                    <tr><td>Острый кризис, истерики</td><td>Шиманская, Бурьевая</td></tr>
+                    <tr><td>💭 Глубокое понимание причин</td><td>Петрановская</td></tr>
+                    <tr><td>👩‍🏫 Профессиональное изучение</td><td>Выготский, Эльконин</td></tr>
+                    <tr><td>🧠 Диагностика и коррекция</td><td>Малкина-Пых</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="warning-note">⚠️ Представленные материалы носят информационный характер. При выраженных трудностях обратитесь к специалисту.</div>
+    </div>
+
+    <!-- СТРАНИЦА 7: СЛОВАРЬ -->
+    <div id="dictionary-page" class="page">
+        <h2>Глоссарий</h2>
+        
+        <div class="dict-section-title">Основные понятия</div>
+        <div class="dictionary-grid">
+            <div class="dict-card"><div class="dict-term">Кризис развития</div><div class="dict-desc">Переходный этап между стабильными периодами, сопровождающийся качественными изменениями психики.</div></div>
+            <div class="dict-card"><div class="dict-term">Кризис 3 лет</div><div class="dict-desc">Возрастной кризис (2,5–4 года), связанный с отделением «Я» от взрослого и формированием самосознания.</div></div>
+            <div class="dict-card"><div class="dict-term">Кризис 7 лет</div><div class="dict-desc">Кризис перехода к школьному возрасту (6–8 лет), характеризующийся утратой непосредственности.</div></div>
+            <div class="dict-card"><div class="dict-term">Новообразование</div><div class="dict-desc">Новое психическое качество, формирующееся к концу кризисного периода.</div></div>
+            <div class="dict-card"><div class="dict-term">Сензитивный период</div><div class="dict-desc">Временной интервал, наиболее благоприятный для развития определённых психических функций.</div></div>
+        </div>
+
+        <div class="dict-section-title">Симптоматика кризиса 3 лет</div>
+        <div class="dictionary-grid">
+            <div class="dict-card"><div class="dict-term">Негативизм</div><div class="dict-desc">Реакция отрицания на предложения взрослого, не связанная с содержанием предложения.</div></div>
+            <div class="dict-card"><div class="dict-term">Упрямство</div><div class="dict-desc">Настаивание на своём решении вопреки разумным доводам.</div></div>
+            <div class="dict-card"><div class="dict-term">Строптивость</div><div class="dict-desc">Протест против норм и правил воспитания в целом.</div></div>
+            <div class="dict-card"><div class="dict-term">Своеволие</div><div class="dict-desc">Стремление к самостоятельному выполнению действий.</div></div>
+            <div class="dict-card"><div class="dict-term">Обесценивание</div><div class="dict-desc">Утрата ценности прежних привязанностей, игрушек, правил.</div></div>
+        </div>
+
+        <div class="dict-section-title">Симптоматика кризиса 7 лет</div>
+        <div class="dictionary-grid">
+            <div class="dict-card"><div class="dict-term">Потеря непосредственности</div><div class="dict-desc">Появление интеллектуального опосредования между переживанием и действием.</div></div>
+            <div class="dict-card"><div class="dict-term">Манерничанье</div><div class="dict-desc">Демонстративное, неестественное поведение.</div></div>
+            <div class="dict-card"><div class="dict-term">Симптом «горькой конфеты»</div><div class="dict-desc">Расхождение внешнего спокойствия и внутреннего страдания.</div></div>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 8: ИГРЫ -->
+    <div id="games-page" class="page">
+        <h2>Интерактивные материалы</h2>
+        <div class="game-container">
+            <iframe class="game-iframe" src="https://learningapps.org/watch?v=puj5phs1k26" title="Викторина"></iframe>
+            <div class="game-description" style="text-align: center; margin-top: 0.8rem; font-size: 0.85rem; color: #6a6a6a;">Интерактивная викторина по теме возрастных кризисов</div>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 9: УЧЕБНЫЙ ЛИСТ -->
+    <div id="worksheet-page" class="page">
+        <h2>Практическое задание</h2>
+        <div class="worksheet-container">
+            <iframe class="worksheet-iframe" src="https://app.wizer.me/category/worksheet/IEJUJD-krizisy-tryoh-i-semi-let" title="Учебный лист"></iframe>
+            <div class="worksheet-description" style="text-align: center; margin-top: 0.8rem; font-size: 0.85rem; color: #6a6a6a;">Интерактивный рабочий лист для закрепления материала</div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Мам, я расту | Проект по детской психологии | Информационный ресурс</p>
+    </footer>
+</div>
+
+<script>
+    const tabs = document.querySelectorAll('.tab-btn');
+    const pages = {
+        main: document.getElementById('main-page'),
+        passport: document.getElementById('passport-page'),
+        presentation: document.getElementById('presentation-page'),
+        essay: document.getElementById('essay-page'),
+        mindmap: document.getElementById('mindmap-page'),
+        literature: document.getElementById('literature-page'),
+        dictionary: document.getElementById('dictionary-page'),
+        games: document.getElementById('games-page'),
+        worksheet: document.getElementById('worksheet-page')
+    };
+    
+    function switchPage(pageId) {
+        Object.values(pages).forEach(page => { if(page) page.classList.remove('active-page'); });
+        if(pages[pageId]) pages[pageId].classList.add('active-page');
+        tabs.forEach(btn => {
+            btn.classList.remove('active');
+            if(btn.getAttribute('data-page') === pageId) btn.classList.add('active');
+        });
+    }
+    
+    tabs.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const page = btn.getAttribute('data-page');
+            if(page && pages[page]) switchPage(page);
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    });
+</script>
+</body>
+</html>
